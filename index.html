@@ -54,6 +54,9 @@ nav.top{position:relative;z-index:3;display:flex;align-items:center;justify-cont
 .links .lng a:hover{color:var(--pink)}
 .links .lng a[aria-current="true"]{background:var(--ink);color:var(--paper)}
 .links a:hover{background:color-mix(in srgb,var(--paper) 55%,transparent)}
+.links a.cvl{display:inline-flex;align-items:center;gap:5px;margin-left:4px;background:var(--ok);color:#fff;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.links a.cvl:hover{background:color-mix(in srgb,var(--ok) 85%,#000)}
+.links a.cvl svg{width:16px;height:16px}
 .snd{width:44px;height:44px;border-radius:50%;border:0;background:var(--paper);color:var(--pink);display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 0 rgba(0,0,0,.15);margin-left:6px}
 .snd svg{width:22px;height:22px}
 .snd .off{display:none}.snd[aria-pressed=true] .on{display:none}.snd[aria-pressed=true] .off{display:block}
@@ -328,7 +331,7 @@ footer{color:#ffe0c7;font-size:14px;margin-top:48px}
     <nav class="top" aria-label="Secciones" data-en-label="Sections">
       <a class="brand" href="#inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="22" width="16" height="16" rx="4" fill="#2f6bff"/><rect x="22" y="22" width="16" height="16" rx="4" fill="#12b886"/><rect x="22" y="2" width="16" height="16" rx="4" fill="#e5383b"/></svg><b>Stack Trace</b></a>
       <div class="links">
-        <a href="#juego" data-en="Game">Juego</a><a href="#proyectos" data-en="Projects">Proyectos</a><a href="#experiencia" data-en="Experience">Experiencia</a><a href="#herramientas" data-en="Tools">Herramientas</a><a href="#formacion" data-en="Education">Formación</a><a href="#contacto" data-en="Contact">Contacto</a>
+        <a href="#juego" data-en="Game">Juego</a><a href="#proyectos" data-en="Projects">Proyectos</a><a href="#experiencia" data-en="Experience">Experiencia</a><a href="#herramientas" data-en="Tools">Herramientas</a><a href="#formacion" data-en="Education">Formación</a><a href="#contacto" data-en="Contact">Contacto</a><a class="cvl" href="cv/CV-Adiary-Hernandez.pdf" target="_blank" rel="noopener" aria-label="CV en PDF (se abre en otra pestaña)" data-en-label="CV in PDF (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>CV</a>
         <button class="snd" id="snd" type="button" aria-pressed="false" aria-label="Silenciar sonido">
           <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
           <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z" fill="currentColor"/><path d="M17 9l5 6M22 9l-5 6"/></svg>
